@@ -4,7 +4,7 @@ export default function Layer2Page()
   return ( 
     
     <main className="">
-        (Second page yaaaas)
+        (Second page yas)
         <Link href = "/">click</Link>
     </main>
   );
