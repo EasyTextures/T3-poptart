@@ -22,6 +22,7 @@
   "dependencies": {
     "@t3-oss/env-nextjs": "^0.12.0",
     "@uploadthing/react": "^7.3.3",
+    "@vercel/postgres": "^0.10.0",
     "drizzle-orm": "^0.41.0",
     "next": "^16.6.0-canary.17",
     "postgres": "^3.4.4",
